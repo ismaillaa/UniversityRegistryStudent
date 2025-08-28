@@ -1,0 +1,74 @@
+﻿@{
+    ViewData["Title"] = "University Student Mangement";
+}
+
+<div class="container mt-5">
+    <!-- Hero Section -->
+    <div class="text-center mb-5">
+        <h1 class="display-4 fw-bold text-gradient">
+            🎓 Welcome to the <span class="text-primary">University Student Registry</span>
+        </h1>
+        <p class="lead text-muted mt-3">
+            Manage your students easily and securely.
+            Please <strong>log in</strong> or <strong>register</strong> to access the system.
+        </p>
+    </div>
+
+    <!-- Login/Register CTA -->
+    <div class="d-flex justify-content-center mb-5 gap-3">
+        <a asp-area="Identity" asp-controller="Account" asp-action="Login" class="btn btn-primary btn-lg shadow-sm px-4">
+            <i class="bi bi-box-arrow-in-right me-2"></i> Login
+        </a>
+        <a asp-area="Identity" asp-controller="Account" asp-action="Register" class="btn btn-outline-success btn-lg shadow-sm px-4">
+            <i class="bi bi-person-plus-fill me-2"></i> Register
+        </a>
+    </div>
+
+    <!-- Illustration -->
+    <div class="text-center mb-5">
+        <img src="https://cdn-icons-png.flaticon.com/512/1041/1041916.png"
+             alt="Student Illustration"
+             width="230"
+             class="shadow-lg rounded-circle border border-3 border-light" />
+    </div>
+
+    <!-- Features Section -->
+    <div class="row text-center">
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <i class="bi bi-lock-fill display-4 text-primary"></i>
+                    <h5 class="mt-3">Secure Access</h5>
+                    <p class="text-muted">Your data is protected. Only registered users can manage students.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <i class="bi bi-person-lines-fill display-4 text-success"></i>
+                    <h5 class="mt-3">Manage Students</h5>
+                    <p class="text-muted">Add, update, search, and delete student information seamlessly.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <i class="bi bi-speedometer2 display-4 text-warning"></i>
+                    <h5 class="mt-3">Fast & Intuitive</h5>
+                    <p class="text-muted">Enjoy a clean, modern, and responsive interface built with Bootstrap.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Custom Styles -->
+@* <style>
+    .text-gradient {
+        background: linear-gradient(45deg, #007bff, #6610f2);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+</style> *@
